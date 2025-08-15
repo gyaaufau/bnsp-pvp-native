@@ -1,0 +1,35 @@
+{
+    "name": "bnsp-cooking-school-system",
+    "version": "1.0.0",
+    "description": "Website Sekolah Memasak Prima dengan PHP Native dan Tailwind CSS",
+    "main": "index.html",
+    "scripts": {
+        "dev": "echo 'Starting development server...' && php -S localhost:8000",
+        "build": "echo 'No build process needed for PHP native project'",
+        "watch": "echo 'Use PHP built-in server for development'",
+        "tailwind-build": "npx tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch",
+        "install-tailwind": "npm install -D tailwindcss && npx tailwindcss init"
+    },
+    "keywords": [
+        "php",
+        "native",
+        "tailwindcss",
+        "cooking-school",
+        "sekolah-memasak",
+        "crud",
+        "mysql"
+    ],
+    "author": "Developer",
+    "license": "MIT",
+    "devDependencies": {
+        "tailwindcss": "^3.4.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/username/bnsp-cooking-school-system.git"
+    },
+    "bugs": {
+        "url": "https://github.com/username/bnsp-cooking-school-system/issues"
+    },
+    "homepage": "https://github.com/username/bnsp-cooking-school-system#readme"
+}
